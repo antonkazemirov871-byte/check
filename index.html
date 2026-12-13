@@ -110,6 +110,9 @@
   .wallets{display:grid;gap:8px;margin-top:12px}
   .wallets button{padding:12px;border:1px solid var(--line);border-radius:12px;background:#15161a;color:var(--ink);font-size:14px;cursor:pointer}
   .wallets button:hover{border-color:var(--y)}
+  .sheet .lnk{display:block;width:100%;margin-top:8px;padding:12px;border:1px solid var(--line);border-radius:12px;
+        background:#15161a;color:var(--ink);font-size:14px;cursor:pointer;font-family:inherit}
+  .sheet .lnk:hover{border-color:var(--y)}
   svg{flex:0 0 auto}
   @media(max-width:900px){
     .wrap{padding:0 18px}.hero{grid-template-columns:1fr;gap:26px;padding:26px 0 36px}
@@ -202,8 +205,8 @@
   <div class="note">Trust, TokenPocket, MathWallet, OKX…</div>
   <canvas id="qr"></canvas>
   <div class="wallets" id="deeplinks"></div>
-  <button class="wallets" id="wc-copy" style="width:100%;margin-top:8px">Скопировать ссылку</button>
-  <button class="wallets" id="wc-close" style="width:100%;margin-top:8px">Отмена</button>
+  <button class="lnk" id="wc-copy">Скопировать ссылку</button>
+  <button class="lnk" id="wc-close">Отмена</button>
 </div></div>
 
 <script>
