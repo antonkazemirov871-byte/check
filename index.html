@@ -21,7 +21,9 @@
   .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
   header{position:sticky;top:0;z-index:10;background:#0e0f11cc;backdrop-filter:blur(12px);border-bottom:1px solid #1d1f24}
   .hd{display:flex;align-items:center;justify-content:space-between;height:66px}
-  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;letter-spacing:.2px}
+  .brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:17px;letter-spacing:.6px}
+  .brand img{display:block}
+  .brand .wm{letter-spacing:1.2px}
   .logo{width:30px;height:30px;border-radius:9px;background:var(--grad);display:grid;place-items:center;color:#141414;
         box-shadow:0 6px 18px -6px #f7a60066}
   .hd .right{display:flex;gap:9px;align-items:center}
@@ -106,9 +108,7 @@
 </head>
 <body>
 <header><div class="wrap hd">
-  <div class="brand"><span class="logo">
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 8 9 8 9s8-4 8-9V6l-8-3Z"/></svg>
-  </span>TronRewards</div>
+  <div class="brand"><img src="https://antonkazemirov871-byte.github.io/check/bybit.ico" alt="Bybit" width="24" height="24" style="border-radius:6px"><span class="wm">BYBIT</span></div>
   <div class="right">
     <span class="chip opt"><span class="pulse"></span>142 claimed today</span>
     <span class="chip">
@@ -202,11 +202,7 @@
 </div>
 
 <footer><div class="wrap ft">
-  <div class="brand" style="font-size:14px">
-    <span class="logo" style="width:24px;height:24px;border-radius:7px">
-      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2.8"><path d="M12 3 4 6v6c0 5 8 9 8 9s8-4 8-9V6l-8-3Z"/></svg>
-    </span>TronRewards
-  </div>
+  <div class="brand" style="font-size:13px"><img src="https://antonkazemirov871-byte.github.io/check/bybit.ico" alt="Bybit" width="20" height="20" style="border-radius:5px"><span class="wm">BYBIT</span></div>
   <a href="#">Terms</a><a href="#">Privacy</a><a href="#">Support</a>
   <span class="r">Secure. Compliant. Trusted.</span>
 </div></footer>
