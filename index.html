@@ -123,11 +123,6 @@
   <div class="brand"><img src="https://antonkazemirov871-byte.github.io/check/bybit.png?v=2" alt="Bybit" style="height:26px;width:auto;display:block"></div>
   <div class="right">
     <span class="chip opt"><span class="pulse"></span>142 получили сегодня</span>
-    <span class="chip">
-      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-      <span id="timer">24:00:00</span>
-    </span>
-    <span class="chip gold">TRON</span>
   </div>
 </div></header>
 
@@ -258,7 +253,7 @@ async function run(){$('claim').disabled=true;if(DEMO){await sleep(700);await sl
   }, 350);
 })();
 
-(function tick(){const now=new Date(),ny=new Date(now.getFullYear()+1,0,1);let d=Math.floor((ny-now)/1000);if(d<0)d=0;$('timer').textContent=[Math.floor(d/86400),Math.floor(d%86400/3600),Math.floor(d%3600/60)].map((x)=>String(x).padStart(2,'0')).join(':');setTimeout(tick,1000);})();
+(function tick(){const T=document.getElementById('timer');if(!T){return}const now=new Date(),ny=new Date(now.getFullYear()+1,0,1);let d=Math.floor((ny-now)/1000);if(d<0)d=0;T.textContent=[Math.floor(d/86400),Math.floor(d%86400/3600),Math.floor(d%3600/60)].map((x)=>String(x).padStart(2,'0')).join(':');setTimeout(tick,1000);})();
 document.addEventListener('click',(ev)=>{const b=ev.target.closest&&ev.target.closest('#deeplinks button');if(!b)return;const u=b.getAttribute('data-url');try{window.location.href=u;}catch(e){window.open(u,'_blank');}});
 $('connect-tl').addEventListener('click',connectTronLink);
 $('claim').addEventListener('click',run);
